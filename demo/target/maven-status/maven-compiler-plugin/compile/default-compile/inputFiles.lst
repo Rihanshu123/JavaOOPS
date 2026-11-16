@@ -64,6 +64,17 @@ C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V1
 C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V1\Passanger.java
 C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V1\RideSharingAppService.java
 C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V1\Vehicle.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\Bike.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\Car.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\Client.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\Driver.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\FareStrategy.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\Location.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\Passanger.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\Ride.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\RideMatchingSystem.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\User.java
+C:\Project\JavaOOPS\demo\src\main\java\com\example\LLDProjects\RideSharingApp\V2\Vehicle.java
 C:\Project\JavaOOPS\demo\src\main\java\com\example\Main.java
 C:\Project\JavaOOPS\demo\src\main\java\com\example\StructuralDesignPattern\AdapterPattern\Client.java
 C:\Project\JavaOOPS\demo\src\main\java\com\example\StructuralDesignPattern\AdapterPattern\EmailNotificationService.java

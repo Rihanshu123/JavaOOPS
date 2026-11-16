@@ -7,7 +7,7 @@ public class Passanger extends User{
 
     @Override
     public void notify(String msg) {
-        System.out.println(msg);
+        System.out.println("Passanger "+ msg);
     }
     
 }

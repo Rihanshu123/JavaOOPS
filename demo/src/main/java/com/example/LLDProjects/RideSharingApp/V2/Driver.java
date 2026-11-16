@@ -1,7 +1,5 @@
 package com.example.LLDProjects.RideSharingApp.V2;
 
-import com.example.LLDProjects.RideSharingApp.V1.Vehicle;
-
 public class Driver extends User{
     private Vehicle vehicle;
     public Driver(String name, String email, Location location, Vehicle vehicle){
@@ -13,7 +11,7 @@ public class Driver extends User{
     }
     @Override
     public void notify(String msg) {
-        System.out.println(msg);
+        System.out.println("Driver "+ msg);
     }
 
 }
